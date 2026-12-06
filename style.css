@@ -77,7 +77,7 @@ nav a:hover::after,nav a[aria-current="page"]::after{right:0}
 
 /* marquee */
 .marquee{border-block:1px solid var(--line);overflow:hidden;padding-block:18px;white-space:nowrap;position:relative}
-.marquee-track{display:inline-flex;align-items:center;gap:36px;animation:slide 60s linear infinite;font-family:var(--f-display);font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:clamp(28px,4.5vw,56px);letter-spacing:-.01em}
+.marquee-track{display:inline-flex;align-items:center;gap:36px;animation:slide 90s linear infinite;font-family:var(--f-display);font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:clamp(28px,4.5vw,56px);letter-spacing:-.01em}
 .marquee-track span:nth-of-type(even){color:transparent;-webkit-text-stroke:1px var(--paper)}
 .marquee-track svg{width:.7em;height:.7em;fill:var(--paper);flex:none}
 @keyframes slide{to{transform:translateX(-50%)}}
